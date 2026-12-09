@@ -6,17 +6,25 @@
   <img src="assets/header-en.svg" alt="Victor Gabriel — Full-Stack Software Engineer" width="100%" />
 </p>
 
-I build production software focused on real business operations: **financial platforms, multi-tenant SaaS products, ERP and banking integrations, fast web interfaces, and AI agent automations**.
+I build production software for real-world operations: **multi-tenant financial platforms, ERP/accounting systems, external API integrations, and AI agent automations**.
 
-I work end-to-end — from database design and backend APIs to responsive interfaces crafted for daily desktop and mobile use. Most of my daily output (2,000+ contributions in the past year) lives in private production repositories; below are selected open repositories and the systems I build.
+I work end-to-end — from data architecture, security, and infrastructure to responsive interfaces designed for daily desktop and mobile workflows. Most of my output (2,000+ contributions in the past year) runs in private production repositories; below are the systems I build, the engineering patterns applied in production, and selected public projects.
 
 ---
 
 ### In production (private repositories)
 
-- **Multi-Company Financial Platform & ERP** — executive dashboards, P&L / cash flow (DRE/DFC), bank and card reconciliation, ERP API integrations (Omie), corporate OAuth (Microsoft/Google), and automated Excel/PDF reporting.
-- **Custom Web Systems & E-commerce** — conversion-focused storefronts, checkout flows (Mercado Pago / PIX), and responsive admin dashboards.
-- **AI Agents & Operational Automation** — reconciliation and analysis pipelines, MCP (Model Context Protocol) servers, browser automation, and autonomous workflows backed by structured knowledge bases.
+- **Multi-Company Financial Platform & ERP** — full platform covering P&L (DRE), cash flow (DFC), budgeting/forecasting, accounting, and ERP modules, running on Docker + Nginx + Cloudflare Tunnel across domain-isolated PostgreSQL databases, ERP API integrations (Omie), corporate OAuth (Microsoft/Google), and automated Excel/PDF reporting.
+- **AI Agents & Operational Automation** — MCP (Model Context Protocol) servers, per-tenant BYOK AI keys, human-in-the-loop approval pipelines with payload previews prior to external API writes, automated reconciliation, and agents with persistent memory and active retrieval.
+
+---
+
+### Architecture & production engineering
+
+- **Multi-Tenancy & Data Integrity:** strict `company_id` isolation via centralized dependencies, domain-separated PostgreSQL databases (Core, ERP, Accounting), ASGI middleware with per-request `ContextVar`, content-hash idempotency for bank/card statement ingestion, and per-tenant daily `UNIQUE`-locked schedulers.
+- **Performance & Caching:** read cache invalidation driven by live PostgreSQL table stats (`pg_stat_user_tables`), pluggable cache-aside backends (in-memory ↔ Redis), frontend SWR (`React Query` + `Zustand`), and connection pool tuning.
+- **Security & Reliability:** hardened `HttpOnly` + `SameSite=Strict` JWT cookie auth, `jti` token revocation, constant-time anti-enumeration login, browser-bound sessions via **WebCrypto** (software DBSC), granular module RBAC with anti-IDOR/BOLA guards, strict CSP, `TRUSTED_PROXIES` rate limiting, non-root containers, and verified Restic backups.
+- **AI & UI Engineering:** strict separation between LLM reasoning and deterministic server-side financial calculations, read-only MCP servers wired into business logic, WeasyPrint PDF generation, and GPU-composited WAAPI animations (`transform`/`opacity`).
 
 ---
 
@@ -30,14 +38,14 @@ I work end-to-end — from database design and backend APIs to responsive interf
 
 ### Core stack
 
-- **Frontend:** TypeScript, React, Next.js, Vite, Tailwind CSS, Framer Motion
-- **Backend & Data:** Node.js, Python, FastAPI, PostgreSQL, Prisma, SQLite
-- **Integrations & Infra:** REST APIs, OAuth, Mercado Pago, ERP APIs (Omie), Firebase, Git/CI
-- **AI & Automation:** Autonomous agents, MCP, workflow automation, Playwright
+- **Frontend:** TypeScript, React, Next.js, Vite, Tailwind CSS, React Query, Zustand, Recharts
+- **Backend & Data:** Python, FastAPI, Node.js, PostgreSQL, Prisma, SQLite, Redis
+- **Infra & Security:** Docker Compose, Nginx, Cloudflare Tunnel, OAuth, WebCrypto, Restic, Git/CI
+- **AI & Automation:** Autonomous agents, MCP (Model Context Protocol), Playwright, WeasyPrint
 
 ---
 
 ### Open to projects
 
-Available for custom full-stack development, SaaS products, integrations, and operational automations.
+Available for custom full-stack engineering, SaaS platforms, critical integrations, and AI automations.
 Direct contact: `victorgabriellinsdearaujo@gmail.com`

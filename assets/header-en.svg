@@ -3,15 +3,15 @@
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1"/>
     </pattern>
-    <radialGradient id="amberGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 40) rotate(25) scale(520 260)">
-      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.14"/>
-      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.03"/>
+    <radialGradient id="tealGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 38) rotate(24) scale(560 270)">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.20"/>
+      <stop offset="52%" stop-color="#0d9488" stop-opacity="0.05"/>
       <stop offset="100%" stop-color="#0b0e14" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#f59e0b"/>
-      <stop offset="55%" stop-color="#fbbf24" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="55%" stop-color="#14b8a6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="clip">
       <rect x="1" y="1" width="1198" height="288" rx="14"/>
@@ -21,15 +21,15 @@
   <g clip-path="url(#clip)">
     <rect width="1200" height="290" fill="#0b0e14"/>
     <rect width="1200" height="290" fill="url(#grid)"/>
-    <rect width="1200" height="290" fill="url(#amberGlow)"/>
+    <rect width="1200" height="290" fill="url(#tealGlow)"/>
     <rect x="0" y="0" width="1200" height="2" fill="url(#accentLine)"/>
 
-    <circle cx="64" cy="68" r="4.5" fill="#f59e0b"/>
+    <circle cx="64" cy="68" r="4.5" fill="#2dd4bf"/>
     <text x="80" y="72.5" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.6" fill="#9ca3af">VICTOR GABRIEL  ·  @VICTORRXS</text>
 
     <text x="58" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.0" fill="#f9fafb">Full-Stack Software Engineer</text>
 
-    <text x="60" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#9ca3af">Financial platforms, web products, ERP integrations, and AI automations.</text>
+    <text x="60" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#9ca3af">Financial platforms, multi-tenant systems, ERP integrations, and AI agents.</text>
 
     <g transform="translate(60, 214)">
       <rect x="0" y="0" width="124" height="30" rx="7" fill="#131720" stroke="#252c38" stroke-width="1"/>
@@ -47,8 +47,8 @@
       <rect x="468" y="0" width="98" height="30" rx="7" fill="#131720" stroke="#252c38" stroke-width="1"/>
       <text x="517" y="19.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, monospace" font-size="12" fill="#d1d5db">Python</text>
 
-      <rect x="576" y="0" width="110" height="30" rx="7" fill="#131720" stroke="#252c38" stroke-width="1"/>
-      <text x="631" y="19.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, monospace" font-size="12" fill="#fbbf24">AI Agents</text>
+      <rect x="576" y="0" width="110" height="30" rx="7" fill="#0d2224" stroke="#1f4e52" stroke-width="1"/>
+      <text x="631" y="19.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, monospace" font-size="12" fill="#2dd4bf">AI Agents</text>
     </g>
 
     <rect x="782" y="42" width="360" height="206" rx="12" fill="#10141c" stroke="#232a36" stroke-width="1.5"/>
@@ -58,15 +58,15 @@
     <text x="1122" y="66" text-anchor="end" font-family="SFMono-Regular, ui-monospace, Menlo, monospace" font-size="11" fill="#6e7681">profile.config</text>
     <line x1="782" y1="78" x2="1142" y2="78" stroke="#1e2430" stroke-width="1"/>
     <text x="806" y="108" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#6e7681">focus</text>
-    <text x="912" y="108" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#e6edf3">SaaS · Fintech · Web</text>
-    <text x="806" y="136" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#6e7681">stack</text>
-    <text x="912" y="136" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#e6edf3">Full-Stack + APIs + ERP</text>
+    <text x="912" y="108" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#e6edf3">SaaS · Fintech · ERP</text>
+    <text x="806" y="136" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#6e7681">arch</text>
+    <text x="912" y="136" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#e6edf3">Multi-tenant · APIs</text>
     <text x="806" y="164" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#6e7681">ai</text>
     <text x="912" y="164" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#e6edf3">Agents · MCP · Workflows</text>
     <text x="806" y="192" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#6e7681">activity</text>
-    <text x="912" y="192" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#fbbf24">2,000+ commits / year</text>
+    <text x="912" y="192" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#2dd4bf">2,000+ commits / year</text>
     <text x="806" y="220" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#6e7681">status</text>
-    <text x="912" y="220" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#fbbf24">Open to new projects</text>
+    <text x="912" y="220" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#2dd4bf">Open to new projects</text>
   </g>
 
   <rect x="1" y="1" width="1198" height="288" rx="14" stroke="#242b38" stroke-width="2"/>
