@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/header-pt.svg" alt="Victor Gabriel — Engenheiro de Software Full-Stack" width="100%" />
+  <img src="assets/header-pt.svg" alt="Victor Gabriel — Desenvolvedor de Software Full-Stack" width="100%" />
 </p>
 
 Desenvolvo software de produção voltado para operação real: **plataformas financeiras multi-tenant, sistemas ERP/contábeis, integrações com APIs externas e automações com agentes de IA**.
